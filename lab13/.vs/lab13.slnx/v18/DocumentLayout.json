@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\labs\\lab13\u0445\u0443\u0439\u043D\u044F\\lab13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D58A55E3-5548-4C2C-868A-5FE29449A1E7}|lab13\\lab13.vcxproj|E:\\labs\\lab13\u0445\u0443\u0439\u043D\u044F\\lab13\\lab13\\Source.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D58A55E3-5548-4C2C-868A-5FE29449A1E7}|lab13\\lab13.vcxproj|solutionrelative:lab13\\Source.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.c",
+              "DocumentMoniker": "E:\\labs\\lab13\u0445\u0443\u0439\u043D\u044F\\lab13\\lab13\\Source.c",
+              "RelativeDocumentMoniker": "lab13\\Source.c",
+              "ToolTip": "E:\\labs\\lab13\u0445\u0443\u0439\u043D\u044F\\lab13\\lab13\\Source.c",
+              "RelativeToolTip": "lab13\\Source.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-17T21:56:01.718Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

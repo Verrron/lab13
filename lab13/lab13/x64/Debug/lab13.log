@@ -1,0 +1,4 @@
+﻿  Source.c
+E:\labs\lab13хуйня\lab13\lab13\Source.c(15,5): warning C4013: SetConsoleCP: нет определения; предполагается "extern" с возвратом типа "int"
+E:\labs\lab13хуйня\lab13\lab13\Source.c(16,5): warning C4013: SetConsoleOutputCP: нет определения; предполагается "extern" с возвратом типа "int"
+  lab13.vcxproj -> E:\labs\lab13хуйня\lab13\x64\Debug\lab13.exe
